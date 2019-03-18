@@ -2,7 +2,7 @@
 
 |Date|Version|Update|Author|
 |:--:|:----:|:-------:|:---:|
-|27/08/2019|0.1|Git branching policies|Gabriel Ziegler|
+|17/04/2019|0.1|Git branching policies|Gabriel Ziegler|
 
 # Branches policy
 
@@ -12,7 +12,7 @@
 
 * Practical example:
 
-A branch for issue "#4 use significant variables names" should look like:
+A branch for the issue "#4 use significant variables names" should look like:
 
 ```git
 git checkout -b 4-use-significant-variables-names
