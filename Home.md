@@ -8,7 +8,7 @@ Welcome to the 2019.1-Grupo-10 wiki!
 |:---------------------:|:---------------------------------:|:-------------------------------------------------------------------:|
 |  Gabriel Ziegler      |  [gabrielziegler3@gmail.com]()    |   [@gabrielziegler3](https://github.com/gabrielziegler3)            |
 |  Davi Alves           |  |  |
-|  Thiago Ferreira      |  |  |
+|  Thiago Ferreira      | [thiagoiferreira@outlook.com] |  | [@thiagoiferreira](https://github.com/thiagoiferreira)
 |  Carlos Aragon        |  |  |
 
 ### MDS
