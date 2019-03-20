@@ -15,7 +15,7 @@ Welcome to the 2019.1-Grupo-10 wiki!
 
 |         Nome          |               Email               |                 GitHub                                              |
 |:---------------------:|:---------------------------------:|:-------------------------------------------------------------------:|
-|  Ernando |  |  |
+|  Ernando | [ernando.silva.braga@gmail.com]() | [@ZarathosDeath](https://github.com/ZarathosDeath) |
 |  Bruno |  |  |
 |  Eugenio Sales |  |  |
 |  Alex Porto |  |  |
