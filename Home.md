@@ -7,7 +7,7 @@ Welcome to the 2019.1-Grupo-10 wiki!
 |         Nome          |               Email               |                 GitHub                                              |
 |:---------------------:|:---------------------------------:|:-------------------------------------------------------------------:|
 |  Gabriel Ziegler      |  [gabrielziegler3@gmail.com]()    |   [@gabrielziegler3](https://github.com/gabrielziegler3)            |
-|  Davi Alves           |  |  |
+|  Davi Alves           |  [davialvb@gmail.com]()  | [@davialvb](https://github.com/davialvb) |
 |  Thiago Ferreira      | [thiagoiferreira@outlook.com]() | [@thiagoiferreira](https://github.com/thiagoiferreira) | 
 |  Carlos Aragon        |  |  |
 
