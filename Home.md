@@ -19,4 +19,4 @@ Welcome to the 2019.1-Grupo-10 wiki!
 |  Bruno |  |  |
 |  Eugenio Sales |  |  |
 |  Alex Porto |  |  |
-|  Joao Victor |  |  |
+|  Joao Victor | [joao15victor08@gmail.com]() | [@joao15victor08](https://github.com/joao15victor08) |
