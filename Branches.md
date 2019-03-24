@@ -2,7 +2,7 @@
 
 |Date|Version|Update|Author|
 |:--:|:----:|:-------:|:---:|
-|17/04/2019|0.1|Git branching policies|Gabriel Ziegler|
+|17/03/2019|0.1|Git branching policies|Gabriel Ziegler|
 
 # Branches policy
 

@@ -2,7 +2,7 @@
 
 |Date|Version|Update|Author|
 |:--:|:----:|:-------:|:---:|
-|17/04/2019|0.1|Commit policy|Gabriel Ziegler|
+|17/03/2019|0.1|Commit policy|Gabriel Ziegler|
 
 # Commit policy
 
