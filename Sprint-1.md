@@ -7,13 +7,12 @@
 # Sprint 1
 
 ## Duração da Sprint
-    <b>Início:</b>24/03/2018
-    <b>Término:</b>30/03/2018
+    Início: 24/03/2018
+    Término: 30/03/2018
 
-___
 ## Objetivo da Sprint
 Essa sprint será focada na continuação do preparo da equipe de desenvolvimento para o projeto, assim como a elaboração da documentação de base do projeto e os requisitos gerais da aplicação.
-
+___
 ## Issues
 
 |Issue|Pontos|
@@ -29,14 +28,14 @@ Essa sprint será focada na continuação do preparo da equipe de desenvolviment
 |Estudo de Docker|3|
 |Fazer gitflow|2|
 
-Pontos Planejados: 37
+**Pontos Planejados:** 37
 ___
 
 ## Equipe
-**Arquiteto:** Davi Alves   
-**DevOps:** Gabriel Ziegler
-**Product Owner:** Carlos Aragon
-**Tech Leader:** Thiago Ferreira  
+**Arquiteto:** Davi Alves <br>   
+**DevOps:** Gabriel Ziegler <br>
+**Product Owner:** Carlos Aragon <br>
+**Tech Leader:** Thiago Ferreira  <br>
 **Equipe de Desenvolvimento:** 
 - Alex Porto
 - Bruno Duarte
