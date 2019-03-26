@@ -3,16 +3,14 @@
 |Date|Version|Update|Author|
 |:--:|:----:|:-------:|:---:|
 |24/03/2019|0.1|Sprint Planning|Thiago Ferreira|
-
-# Sprint 1
-
+___
 ## Duração da Sprint
     Início: 24/03/2018
     Término: 30/03/2018
 
 ## Objetivo da Sprint
 Essa sprint será focada na continuação do preparo da equipe de desenvolvimento para o projeto, assim como a elaboração da documentação de base do projeto e os requisitos gerais da aplicação.
-___
+
 ## Issues
 
 |Issue|Pontos|
