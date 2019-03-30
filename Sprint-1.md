@@ -21,12 +21,11 @@ Essa sprint será focada na continuação do preparo da equipe de desenvolviment
 |Treinamento de Python|2|
 |Elaborar Documento de Visão|5|
 |Plano de Gerenciamento de Riscos|5|
-|Criar documento de definição de done|2|
 |Roadmap do Projeto|5|
 |Estudo de Docker|3|
 |Fazer gitflow|2|
 
-**Pontos Planejados:** 37
+**Pontos Planejados:** 35
 ___
 
 ## Equipe
