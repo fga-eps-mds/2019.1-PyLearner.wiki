@@ -16,7 +16,7 @@ Welcome to the 2019.1-Grupo-10 wiki!
 |         Nome          |	Role		|               Email               |                 GitHub                                              |
 |:---------------------:|:---------------------:|:---------------------------------:|:-------------------------------------------------------------------:|
 |  Ernando 		|      Developer        | [ernando.silva.braga@gmail.com]() | [@ZarathosDeath](https://github.com/ZarathosDeath) |
-|  Bruno 		|      Developer        | [brunnohenriq697@gmail.com]() | [@Mexazonic] |
+|  Bruno 		|      Developer        | [brunnohenriq697@gmail.com]() | [@Mexazonic](https://github.com/Mexazonic) |
 |  Eugenio Sales 	|      Developer        | [eugenio.sales@outlook.com]() | [@Eugeniosales](https://github.com/Eugeniosales) |
 |  Alex Porto 		|      Developer        | [alexportoferreira@hotmail.com]() | [@alexportof](https://github.com/alexportof) |
 |  Joao Victor 		|      Developer        | [joao15victor08@gmail.com]() | [@joao15victor08](https://github.com/joao15victor08) |
