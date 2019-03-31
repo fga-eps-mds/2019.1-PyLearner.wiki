@@ -10,11 +10,10 @@ title: Documento de Visão
 | **Data** | **Versão** | **Modificação** | **Autor** |
 | :------: | :--------: | :-------------: | :-------: |
 | 29/03/2019 | 0.1 | Adicionado Perfis dos Envolvidos | João Victor |
-|  |  |  |  |
-|  |  |  |  |
-|  |  |  |  |
-|  |  |  |  |
-|  |  |  |  |
+| 29/03/2019 | 0.2 | Resumo da parte interessada | Bruno |
+| 29/03/2019 | 0.3 | Finalidade e Versão Geral | Ernando |
+| 30/03/2019 | 0.4 | Ambiente do Usuário | Eugênio Sales |
+
 
 ## **1. Introdução**
 
@@ -55,6 +54,7 @@ Equipe de Desenvolvimento: Composta por discentes de Engenharia de Software da U
 
 
 ### 3.3 Ambiente do Usuário
+O Pylearner consiste em uma integração ao Jupyter Notebook, cujo acesso depende da instalação do app na máquina do usuário para acesso em um Web Browser.
 
 
 ### 3.4 Perfis dos Envolvidos
