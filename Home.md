@@ -9,7 +9,7 @@ Welcome to the 2019.1-Grupo-10 wiki!
 |  Gabriel Ziegler      |        DevOps         |  [gabrielziegler3@gmail.com]()    |   [@gabrielziegler3](https://github.com/gabrielziegler3)            |
 |  Davi Alves           |      Architecture     |  [davialvb@gmail.com]()  | [@davialvb](https://github.com/davialvb) |
 |  Thiago Ferreira      |       Tech Lead       | [thiagoiferreira@outlook.com]() | [@thiagoiferreira](https://github.com/thiagoiferreira) | 
-|  Carlos Aragon        |     Product Manager   | [carloseraragon@gmail.com] | [@carlosaragon] |
+|  Carlos Aragon        |     Product Manager   | [carloseraragon@gmail.com] | [@carlosaragon] https://github.com/carlosaragon) |
 
 ### MDS
 
